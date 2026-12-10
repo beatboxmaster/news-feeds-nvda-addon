@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>News Feeds</title>
+</head>
+<body>
+<h1>News Feeds</h1>
+<p>This add-on lets you read the newspapers and news services of your country from a single window. It has built-in sources for every country, and you choose your country in the NVDA settings.</p>
+
+<h2>Opening the window</h2>
+<p>Press NVDA+Alt+N, or choose News Feeds from the Tools submenu of the NVDA menu. You can change the shortcut in the Input gestures dialog, under the News Feeds category.</p>
+
+<h2>The main window</h2>
+<p>Pressing Tab moves through these controls in order:</p>
+<ol>
+<li>Sources and stories: a tree. The first branch is Top stories, followed by one branch per news source. Press Right arrow to expand a branch and Down arrow to move through its stories. Press Enter on a story to jump to its text.</li>
+<li>Story: a read-only field with the text of the selected story. The summary from the feed is shown at once and is replaced by the full article shortly afterwards, when the source's site allows it.</li>
+<li>Clear: empties the Story field and deselects the story.</li>
+<li>Close: closes the window. Escape does the same.</li>
+<li>Search stories: type one or more keywords and press Enter. The tree then shows only the stories whose title or summary contains all the keywords. Empty the field and press Enter to show everything again.</li>
+<li>Refresh: downloads all the feeds again.</li>
+</ol>
+
+<h2>Settings</h2>
+<p>Open the NVDA menu, Preferences, Settings, and choose the News Feeds category.</p>
+<ul>
+<li>Country: whose newspapers and news services to show. The first choice, Automatic, uses the country set in the Windows region settings. The second choice, International, shows world news services such as the BBC, Al Jazeera, Reuters and the Associated Press. Every country follows in alphabetical order; press the first letter of a country's name to move to it. Country names are shown in your NVDA language and sorted by its alphabetical rules, so accented and other special letters are where you expect them.</li>
+<li>Also show international news services: adds the international sources after those of your country.</li>
+<li>Refresh the feeds when the window is opened: when unchecked, the window reopens with the stories it had last time, and you refresh with the Refresh button. Changing the country always downloads the feeds again.</li>
+<li>Items per feed: how many stories to show for each source, from 5 to 200. Many sources publish fewer stories in their feed than the maximum.</li>
+<li>Number of top stories: how many stories the Top stories branch contains, from 5 to 200.</li>
+<li>Use the built-in sources: uncheck to see only your own sources. This is available only when you have added at least one custom source.</li>
+<li>Custom sources: your own RSS or Atom feeds, with Add, Remove, Edit, Move up and Move down buttons. Custom sources are shown whatever country you choose.</li>
+</ul>
+
+<h2>Notes</h2>
+<ul>
+<li>Many newspapers no longer publish RSS feeds of their own. Their headlines come from Google News, and for these only the headline and a link are available. The last source of every country, Google News followed by the country's name, has the stories about that country from all the publications Google News follows.</li>
+<li>Some sources put articles behind a subscription or block automatic reading. For those stories the summary is shown instead of the full article.</li>
+<li>This add-on was previously called Indonesian Newspapers. If you used it, remove Indonesian Newspapers in the Add-on Store after installing News Feeds, as both use the same shortcut. Your custom sources are carried over.</li>
+</ul>
+</body>
+</html>

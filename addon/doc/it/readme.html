@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Feed di notizie</title>
+</head>
+<body>
+<h1>Feed di notizie</h1>
+<p>Questo componente aggiuntivo permette di leggere i giornali e i servizi di notizie del tuo paese da un&#x27;unica finestra. Contiene fonti integrate per ogni paese, e il paese si sceglie nelle impostazioni di NVDA.</p>
+
+<h2>Aprire la finestra</h2>
+<p>Premi NVDA+Alt+N, oppure scegli Feed di notizie dal sottomenu Strumenti del menu di NVDA. Puoi cambiare questa scorciatoia nella finestra Gesti e tasti di immissione, nella categoria Feed di notizie.</p>
+
+<h2>La finestra principale</h2>
+<p>Il tasto Tab scorre questi controlli nell&#x27;ordine:</p>
+<ol>
+<li>Fonti e notizie: un albero. Il primo ramo è Notizie principali, seguito da un ramo per ogni fonte di notizie. Premi Freccia destra per espandere un ramo e Freccia giù per scorrerne le notizie. Premi Invio su una notizia per passare al suo testo.</li>
+<li>Notizia: un campo di sola lettura con il testo della notizia selezionata. Il riassunto del feed viene mostrato subito e poco dopo sostituito dall&#x27;articolo completo, quando il sito della fonte lo consente.</li>
+<li>Cancella: svuota il campo Notizia e deseleziona la notizia.</li>
+<li>Chiudi: chiude la finestra. Esc fa lo stesso.</li>
+<li>Cerca notizie: digita una o più parole chiave e premi Invio. L&#x27;albero mostrerà solo le notizie il cui titolo o riassunto contiene tutte le parole chiave. Svuota il campo e premi Invio per mostrare di nuovo tutto.</li>
+<li>Aggiorna: scarica di nuovo tutti i feed.</li>
+</ol>
+
+<h2>Impostazioni</h2>
+<p>Apri il menu di NVDA, Preferenze, Impostazioni, e scegli la categoria Feed di notizie.</p>
+<ul>
+<li>Paese: di quale paese mostrare giornali e servizi di notizie. La prima scelta, Automatico, usa il paese impostato nelle impostazioni internazionali di Windows. La seconda, Internazionale, mostra servizi di notizie mondiali come BBC, Al Jazeera, Reuters e Associated Press. Seguono tutti i paesi in ordine alfabetico; premi la prima lettera del nome di un paese per spostarti su di esso. I nomi dei paesi sono mostrati nella lingua di NVDA e ordinati secondo le sue regole alfabetiche, così le lettere accentate e le altre lettere particolari si trovano dove te le aspetti.</li>
+<li>Mostra anche i servizi di notizie internazionali: aggiunge le fonti internazionali dopo quelle del tuo paese.</li>
+<li>Aggiorna i feed all&#x27;apertura della finestra: se non selezionata, la finestra si riapre con le notizie dell&#x27;ultima volta, e aggiorni con il pulsante Aggiorna. Cambiare paese scarica sempre di nuovo i feed.</li>
+<li>Elementi per feed: quante notizie mostrare per ogni fonte, da 5 a 200. Molte fonti pubblicano nel feed meno notizie di questo massimo.</li>
+<li>Numero di notizie principali: quante notizie contiene il ramo Notizie principali, da 5 a 200.</li>
+<li>Usa le fonti integrate: deseleziona per vedere solo le tue fonti. È disponibile solo se hai aggiunto almeno una fonte personalizzata.</li>
+<li>Fonti personalizzate: i tuoi feed RSS o Atom, con i pulsanti Aggiungi, Rimuovi, Modifica, Sposta su e Sposta giù. Le fonti personalizzate vengono mostrate qualunque sia il paese scelto.</li>
+</ul>
+
+<h2>Note</h2>
+<ul>
+<li>Molti giornali non pubblicano più feed RSS propri. I loro titoli provengono da Google News, e per questi sono disponibili solo il titolo e un collegamento. L&#x27;ultima fonte di ogni paese, Google News seguito dal nome del paese, raccoglie le notizie su quel paese da tutte le testate seguite da Google News.</li>
+<li>Alcune fonti mettono gli articoli dietro un abbonamento o bloccano la lettura automatica. Per queste notizie viene mostrato il riassunto al posto dell&#x27;articolo completo.</li>
+<li>Questo componente si chiamava in precedenza Indonesian Newspapers. Se lo usavi, rimuovi Indonesian Newspapers dall&#x27;Add-on Store dopo aver installato Feed di notizie, perché entrambi usano la stessa scorciatoia. Le tue fonti personalizzate vengono mantenute.</li>
+</ul>
+</body>
+</html>

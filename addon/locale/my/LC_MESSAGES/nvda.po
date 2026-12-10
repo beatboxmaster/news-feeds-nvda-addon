@@ -1,0 +1,1039 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsFeeds\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Translators: The name of the add-on, used for its menu item, window and input gestures category.
+#. Translators: The title of the main window of the add-on.
+#. Translators: The name of the add-on's category in the NVDA settings dialog.
+#: addon/globalPlugins/newsFeeds/__init__.py:21
+#: addon/globalPlugins/newsFeeds/newsDialog.py:53
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:61
+msgid "News Feeds"
+msgstr "သတင်း ဖိဒ်များ"
+
+#. Translators: The label of the add-on's item in the NVDA Tools menu.
+#: addon/globalPlugins/newsFeeds/__init__.py:39
+msgid "&News Feeds..."
+msgstr "&သတင်း ဖိဒ်များ..."
+
+#. Translators: The description of the command that opens the add-on's window.
+#: addon/globalPlugins/newsFeeds/__init__.py:64
+msgid "Opens the News Feeds window"
+msgstr "သတင်း ဖိဒ်များ ဝင်းဒိုးကို ဖွင့်သည်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:130
+msgid "Afghanistan"
+msgstr "အာဖဂန်နစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:137
+msgid "Albania"
+msgstr "အယ်လ်ဘေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:141
+msgid "Algeria"
+msgstr "အယ်လ်ဂျီးရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:148
+msgid "Andorra"
+msgstr "အန်ဒိုရာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:152
+msgid "Angola"
+msgstr "အန်ဂိုလာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:159
+msgid "Antigua and Barbuda"
+msgstr "အန်တီဂွါနှင့် ဘာဘူဒါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:163
+msgid "Argentina"
+msgstr "အာဂျင်တီးနား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:172
+msgid "Armenia"
+msgstr "အာမေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:180
+msgid "Australia"
+msgstr "ဩစတြေးလျ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:189
+msgid "Austria"
+msgstr "ဩစတြီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:197
+msgid "Azerbaijan"
+msgstr "အဇာဘိုင်ဂျန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:205
+msgid "Bahamas"
+msgstr "ဘဟားမား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:211
+msgid "Bahrain"
+msgstr "ဘာရိန်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:218
+msgid "Bangladesh"
+msgstr "ဘင်္ဂလားဒေ့ရှ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:228
+msgid "Barbados"
+msgstr "ဘာဘေးဒိုးစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:231
+msgid "Belarus"
+msgstr "ဘီလာရုစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:239
+msgid "Belgium"
+msgstr "ဘယ်လ်ဂျီယမ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:249
+msgid "Belize"
+msgstr "ဘလိဇ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:253
+msgid "Benin"
+msgstr "ဘီနင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:259
+msgid "Bhutan"
+msgstr "ဘူတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:264
+msgid "Bolivia"
+msgstr "ဘိုလီးဗီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:272
+msgid "Bosnia and Herzegovina"
+msgstr "ဘော့စနီးယားနှင့် ဟာဇီဂိုဗီနား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:280
+msgid "Botswana"
+msgstr "ဘော့ဆွာနာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:287
+msgid "Brazil"
+msgstr "ဘရာဇီး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:297
+msgid "Brunei"
+msgstr "ဘရူနိုင်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:302
+msgid "Bulgaria"
+msgstr "ဘူလ်ဂေးရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:312
+msgid "Burkina Faso"
+msgstr "ဘာကီးနား ဖားဆို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:319
+msgid "Burundi"
+msgstr "ဘူရွန်ဒီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:324
+msgid "Cabo Verde"
+msgstr "ကိတ်ဗာဒီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:330
+msgid "Cambodia"
+msgstr "ကမ္ဘောဒီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:337
+msgid "Cameroon"
+msgstr "ကင်မရွန်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:345
+msgid "Canada"
+msgstr "ကနေဒါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:356
+msgid "Central African Republic"
+msgstr "ဗဟို အာဖရိက ပြည်ထောင်စု"
+
+#: addon/globalPlugins/newsFeeds/countries.py:361
+msgid "Chad"
+msgstr "ချဒ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:367
+msgid "Chile"
+msgstr "ချီလီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:376
+msgid "China"
+msgstr "တရုတ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:387
+msgid "Colombia"
+msgstr "ကိုလံဘီယာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:397
+msgid "Comoros"
+msgstr "ကိုမိုရိုစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:403
+msgid "Congo"
+msgstr "ကွန်ဂို-ဘရာဇာဗီးလ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:408
+msgid "Congo (Democratic Republic)"
+msgstr "ကွန်ဂို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:415
+msgid "Costa Rica"
+msgstr "ကို့စ်တာရီကာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:424
+msgid "Côte d'Ivoire"
+msgstr "ကို့တ် ဒီဗွာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:432
+msgid "Croatia"
+msgstr "ခရိုအေးရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:441
+msgid "Cuba"
+msgstr "ကျူးဘား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:450
+msgid "Cyprus"
+msgstr "ဆိုက်ပရပ်စ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:458
+msgid "Czechia"
+msgstr "ချက်ကီယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:468
+msgid "Denmark"
+msgstr "ဒိန်းမတ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:477
+msgid "Djibouti"
+msgstr "ဂျီဘူတီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:482
+msgid "Dominica"
+msgstr "ဒိုမီနီကာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:486
+msgid "Dominican Republic"
+msgstr "ဒိုမီနီကန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:495
+msgid "Ecuador"
+msgstr "အီကွေဒေါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:503
+msgid "Egypt"
+msgstr "အီဂျစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:514
+msgid "El Salvador"
+msgstr "အယ်လ်ဆာဗေးဒိုး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:522
+msgid "Equatorial Guinea"
+msgstr "အီကွေတာ ဂီနီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:527
+msgid "Eritrea"
+msgstr "အီရီထရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:530
+msgid "Estonia"
+msgstr "အက်စတိုးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:538
+msgid "Eswatini"
+msgstr "ဆွာဇီလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:542
+msgid "Ethiopia"
+msgstr "အီသီယိုးပီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:551
+msgid "Fiji"
+msgstr "ဖီဂျီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:559
+msgid "Finland"
+msgstr "ဖင်လန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:568
+msgid "France"
+msgstr "ပြင်သစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:580
+msgid "Gabon"
+msgstr "ဂါဘွန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:588
+msgid "Gambia"
+msgstr "ဂမ်ဘီရာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:594
+msgid "Georgia"
+msgstr "ဂျော်ဂျီယာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:602
+msgid "Germany"
+msgstr "ဂျာမနီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:614
+msgid "Ghana"
+msgstr "ဂါနာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:624
+msgid "Greece"
+msgstr "ဂရိ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:635
+msgid "Grenada"
+msgstr "ဂရီနေဒါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:640
+msgid "Guatemala"
+msgstr "ဂွါတီမာလာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:649
+msgid "Guinea"
+msgstr "ဂီနီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:657
+msgid "Guinea-Bissau"
+msgstr "ဂီနီ-ဘီစော"
+
+#: addon/globalPlugins/newsFeeds/countries.py:661
+msgid "Guyana"
+msgstr "ဂိုင်ယာနာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:668
+msgid "Haiti"
+msgstr "ဟေတီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:676
+msgid "Honduras"
+msgstr "ဟွန်ဒူးရပ်စ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:685
+msgid "Hong Kong"
+msgstr "ဟောင်ကောင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:695
+msgid "Hungary"
+msgstr "ဟန်ဂေရီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:706
+msgid "Iceland"
+msgstr "အိုက်စလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:715
+msgid "India"
+msgstr "အိန္ဒိယ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:730
+msgid "Indonesia"
+msgstr "အင်ဒိုနီးရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:760
+msgid "Iran"
+msgstr "အီရန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:770
+msgid "Iraq"
+msgstr "အီရတ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:779
+msgid "Ireland"
+msgstr "အိုင်ယာလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:788
+msgid "Israel"
+msgstr "အစ္စရေး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:799
+msgid "Italy"
+msgstr "အီတလီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:811
+msgid "Jamaica"
+msgstr "ဂျမေကာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:819
+msgid "Japan"
+msgstr "ဂျပန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:831
+msgid "Jordan"
+msgstr "ဂျော်ဒန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:841
+msgid "Kazakhstan"
+msgstr "ကာဇက်စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:850
+msgid "Kenya"
+msgstr "ကင်ညာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:861
+msgid "Kiribati"
+msgstr "ခီရီဘာတီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:865
+msgid "Kosovo"
+msgstr "ကိုဆိုဗို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:874
+msgid "Kuwait"
+msgstr "ကူဝိတ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:883
+msgid "Kyrgyzstan"
+msgstr "ကာဂျစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:891
+msgid "Laos"
+msgstr "လာအို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:896
+msgid "Latvia"
+msgstr "လတ်ဗီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:905
+msgid "Lebanon"
+msgstr "လက်ဘနွန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:915
+msgid "Lesotho"
+msgstr "လီဆိုသို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:920
+msgid "Liberia"
+msgstr "လိုက်ဘေးရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:927
+msgid "Libya"
+msgstr "လစ်ဗျား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:935
+msgid "Liechtenstein"
+msgstr "လစ်တန်စတိန်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:939
+msgid "Lithuania"
+msgstr "လစ်သူဝေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:947
+msgid "Luxembourg"
+msgstr "လူဇင်ဘတ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:955
+msgid "Macau"
+msgstr "မကာအို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:961
+msgid "Madagascar"
+msgstr "မဒါဂတ်စကား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:968
+msgid "Malawi"
+msgstr "မာလာဝီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:974
+msgid "Malaysia"
+msgstr "မလေးရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:987
+msgid "Maldives"
+msgstr "မော်လ်ဒိုက်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:994
+msgid "Mali"
+msgstr "မာလီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1002
+msgid "Malta"
+msgstr "မောလ်တာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1011
+msgid "Marshall Islands"
+msgstr "မာရှယ် ကျွန်းစု"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1016
+msgid "Mauritania"
+msgstr "မော်ရီတေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1023
+msgid "Mauritius"
+msgstr "မောရစ်ရှ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1030
+msgid "Mexico"
+msgstr "မက်ကဆီကို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1042
+msgid "Micronesia"
+msgstr "မိုင်ခရိုနီရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1047
+msgid "Moldova"
+msgstr "မောလ်ဒိုဗာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1057
+msgid "Monaco"
+msgstr "မိုနာကို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1062
+msgid "Mongolia"
+msgstr "မွန်ဂိုးလီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1066
+msgid "Montenegro"
+msgstr "မွန်တီနိဂရိုး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1074
+msgid "Morocco"
+msgstr "မော်ရိုကို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1085
+msgid "Mozambique"
+msgstr "မိုဇမ်ဘစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1092
+msgid "Myanmar"
+msgstr "မြန်မာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1099
+msgid "Namibia"
+msgstr "နမီးဘီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1107
+msgid "Nauru"
+msgstr "နော်ရူး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1111
+msgid "Nepal"
+msgstr "နီပေါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1121
+msgid "Netherlands"
+msgstr "နယ်သာလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1134
+msgid "New Zealand"
+msgstr "နယူးဇီလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1144
+msgid "Nicaragua"
+msgstr "နီကာရာဂွါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1152
+msgid "Niger"
+msgstr "နိုင်ဂျာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1159
+msgid "Nigeria"
+msgstr "နိုင်ဂျီးရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1172
+msgid "North Korea"
+msgstr "မြောက်ကိုရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1177
+msgid "North Macedonia"
+msgstr "မြောက် မက်ဆီဒိုးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1186
+msgid "Norway"
+msgstr "နော်ဝေ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1195
+msgid "Oman"
+msgstr "အိုမန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1203
+msgid "Pakistan"
+msgstr "ပါကစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1215
+msgid "Palau"
+msgstr "ပလာအို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1220
+msgid "Palestine"
+msgstr "ပါလက်စတိုင်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1229
+msgid "Panama"
+msgstr "ပနားမား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1237
+msgid "Papua New Guinea"
+msgstr "ပါပူအာ နယူးဂီနီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1245
+msgid "Paraguay"
+msgstr "ပါရာဂွေး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1253
+msgid "Peru"
+msgstr "ပီရူး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1263
+msgid "Philippines"
+msgstr "ဖိလစ်ပိုင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1275
+msgid "Poland"
+msgstr "ပိုလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1287
+msgid "Portugal"
+msgstr "ပေါ်တူဂီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1299
+msgid "Puerto Rico"
+msgstr "ပေါ်တိုရီကို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1307
+msgid "Qatar"
+msgstr "ကာတာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1317
+msgid "Romania"
+msgstr "ရိုမေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1328
+msgid "Russia"
+msgstr "ရုရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1342
+msgid "Rwanda"
+msgstr "ရဝန်ဒါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1348
+msgid "Saint Kitts and Nevis"
+msgstr "စိန့်ကစ်နှင့်နီဗီစ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1354
+msgid "Saint Lucia"
+msgstr "စိန့်လူစီယာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1360
+msgid "Saint Vincent and the Grenadines"
+msgstr "စိန့်ဗင်းဆင့်နှင့် ဂရိနေဒိုင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1367
+msgid "Samoa"
+msgstr "ဆမိုးအား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1373
+msgid "San Marino"
+msgstr "ဆန်မာရီနို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1379
+msgid "São Tomé and Príncipe"
+msgstr "ဆောင်တူမေးနှင့် ပရင်စီပီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1383
+msgid "Saudi Arabia"
+msgstr "ဆော်ဒီအာရေးဘီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1396
+msgid "Senegal"
+msgstr "ဆီနီဂေါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1406
+msgid "Serbia"
+msgstr "ဆားဘီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1419
+msgid "Seychelles"
+msgstr "ဆေးရှဲ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1423
+msgid "Sierra Leone"
+msgstr "ဆီယာရာ လီယွန်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1430
+msgid "Singapore"
+msgstr "စင်္ကာပူ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1440
+msgid "Slovakia"
+msgstr "ဆလိုဗက်ကီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1451
+msgid "Slovenia"
+msgstr "ဆလိုဗေးနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1461
+msgid "Solomon Islands"
+msgstr "ဆော်လမွန်ကျွန်းစု"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1468
+msgid "Somalia"
+msgstr "ဆိုမာလီယာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1477
+msgid "South Africa"
+msgstr "တောင်အာဖရိက"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1488
+msgid "South Korea"
+msgstr "တောင်ကိုရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1500
+msgid "South Sudan"
+msgstr "တောင် ဆူဒန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1506
+msgid "Spain"
+msgstr "စပိန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1520
+msgid "Sri Lanka"
+msgstr "သီရိလင်္ကာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1531
+msgid "Sudan"
+msgstr "ဆူဒန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1538
+msgid "Suriname"
+msgstr "ဆူရာနမ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1546
+msgid "Sweden"
+msgstr "ဆွီဒင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1556
+msgid "Switzerland"
+msgstr "ဆွစ်ဇာလန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1569
+msgid "Syria"
+msgstr "ဆီးရီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1577
+msgid "Taiwan"
+msgstr "ထိုင်ဝမ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1589
+msgid "Tajikistan"
+msgstr "တာဂျီကစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1596
+msgid "Tanzania"
+msgstr "တန်ဇန်းနီးယား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1604
+msgid "Thailand"
+msgstr "ထိုင်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1615
+msgid "Timor-Leste"
+msgstr "အရှေ့တီမော"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1618
+msgid "Togo"
+msgstr "တိုဂို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1623
+msgid "Tonga"
+msgstr "တွန်ဂါ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1628
+msgid "Trinidad and Tobago"
+msgstr "ထရီနီဒတ်နှင့် တိုဘက်ဂို"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1634
+msgid "Tunisia"
+msgstr "တူနီးရှား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1645
+msgid "Türkiye"
+msgstr "တူရကီ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1659
+msgid "Turkmenistan"
+msgstr "တာ့ခ်မင်နစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1666
+msgid "Tuvalu"
+msgstr "တူဗားလူ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1670
+msgid "Uganda"
+msgstr "ယူဂန်းဒါး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1679
+msgid "Ukraine"
+msgstr "ယူကရိန်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1692
+msgid "United Arab Emirates"
+msgstr "ယူအေအီး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1703
+msgid "United Kingdom"
+msgstr "ယူနိုက်တက်ကင်းဒမ်း"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1718
+msgid "United States"
+msgstr "အမေရိကန် ပြည်ထောင်စု"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1736
+msgid "Uruguay"
+msgstr "ဥရုဂွေး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1746
+msgid "Uzbekistan"
+msgstr "ဥဇဘက်ကစ္စတန်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1755
+msgid "Vanuatu"
+msgstr "ဗနွားတူ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1761
+msgid "Vatican City"
+msgstr "ဗာတီကန်စီးတီး"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1766
+msgid "Venezuela"
+msgstr "ဗင်နီဇွဲလား"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1777
+msgid "Vietnam"
+msgstr "ဗီယက်နမ်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1790
+msgid "Yemen"
+msgstr "ယီမင်"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1798
+msgid "Zambia"
+msgstr "ဇမ်ဘီယာ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1807
+msgid "Zimbabwe"
+msgstr "ဇင်ဘာဘွေ"
+
+#. Translators: The label of the tree of news sources and stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:67
+msgid "&Sources and stories:"
+msgstr "&ရင်းမြစ်များနှင့် သတင်းများ:"
+
+#. Translators: The label of the read-only field containing the text of the selected story.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:80
+msgid "S&tory:"
+msgstr "&သတင်း:"
+
+#. Translators: The label of the button that empties the story field.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:92
+msgid "C&lear"
+msgstr "&ရှင်းလင်းရန်"
+
+#. Translators: The label of the button that closes the window.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:97
+msgid "&Close"
+msgstr "&ပိတ်ရန်"
+
+#. Translators: The label of the field used to search the stories for a keyword.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:105
+msgid "&Search stories (press Enter to search):"
+msgstr "သတင်းများကို &ရှာရန် (ရှာရန် Enter နှိပ်ပါ):"
+
+#. Translators: The label of the button that downloads the feeds again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:113
+msgid "&Refresh"
+msgstr "&ပြန်လည်ဆန်းသစ်ရန်"
+
+#. Translators: Shown in the tree while the feeds are being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:128
+msgid "Loading the news, please wait..."
+msgstr "သတင်းများ ဖွင့်နေသည်၊ ခဏစောင့်ပါ..."
+
+#. Translators: The name of the tree branch containing the top stories of all sources.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:174
+msgid "Top stories"
+msgstr "ထိပ်တန်းသတင်းများ"
+
+#. Translators: The label of a news source whose feed could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:189
+#, python-brace-format
+msgid "{name} (unavailable)"
+msgstr "{name} (မရနိုင်ပါ)"
+
+#. Translators: The label of a news source in the tree, with its number of stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:192
+#, python-brace-format
+msgid "{name} ({count})"
+msgstr "{name} ({count})"
+
+#. Translators: The label of a story in the top stories branch.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:198
+#, python-brace-format
+msgid "{title}, {source}"
+msgstr "{title}၊ {source}"
+
+#. Translators: Shown in the tree when a search finds nothing.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:208
+msgid "No stories found"
+msgstr "သတင်း မတွေ့ပါ"
+
+#. Translators: Shown in the story field when the feed of the selected source failed to download.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:225
+#, python-brace-format
+msgid "This feed could not be loaded: {error}"
+msgstr "ဤဖိဒ်ကို ဖွင့်၍မရပါ: {error}"
+
+#. Translators: Shown below the summary of a story while its full text is being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:264
+msgid "Loading the full article..."
+msgstr "ဆောင်းပါး အပြည့်အစုံကို ဖွင့်နေသည်..."
+
+#. Translators: Shown below the summary of a story when its full text could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:267
+msgid "The full article is not available, only the summary is shown."
+msgstr "ဆောင်းပါး အပြည့်အစုံ မရနိုင်ပါ၊ အနှစ်ချုပ်ကိုသာ ပြထားသည်။"
+
+#. Translators: Announced when the full text of a story replaces its summary.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:291
+msgid "Full article loaded"
+msgstr "ဆောင်းပါး အပြည့်အစုံ ဖွင့်ပြီးပါပြီ"
+
+#. Translators: Announced when the search field is emptied and all stories are shown again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:311
+msgid "Showing all stories"
+msgstr "သတင်းအားလုံးကို ပြနေသည်"
+
+#. Translators: Announced after a search, with the number of stories that match.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:317
+#, python-brace-format
+msgid "Stories found: {count}"
+msgstr "တွေ့ရှိသော သတင်းများ: {count}"
+
+#. Translators: Announced when the feeds start downloading.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:324
+msgid "Refreshing feeds..."
+msgstr "ဖိဒ်များကို ပြန်လည်ဆန်းသစ်နေသည်..."
+
+#. Translators: Announced when the feeds have been downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:348
+#, python-brace-format
+msgid "{count} stories loaded from {loaded} of {total} sources"
+msgstr "ရင်းမြစ် {total} ခုအနက် {loaded} ခုမှ သတင်း {count} ပုဒ် ဖွင့်ပြီးပါပြီ"
+
+#. Translators: The label of the field for the name of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:25
+msgid "&Name:"
+msgstr "&အမည်:"
+
+#. Translators: The label of the field for the address of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:27
+msgid "&Feed address (RSS or Atom):"
+msgstr "ဖိဒ်၏ &လိပ်စာ (RSS သို့မဟုတ် Atom):"
+
+#. Translators: An error shown when a custom source has no name.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:46
+msgid "Please enter a name for this source."
+msgstr "ဤရင်းမြစ်အတွက် အမည်တစ်ခု ထည့်ပါ။"
+
+#. Translators: An error shown when the address of a custom source is not a web address.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:49
+msgid "Please enter the web address of an RSS or Atom feed."
+msgstr "RSS သို့မဟုတ် Atom ဖိဒ်၏ ဝဘ်လိပ်စာကို ထည့်ပါ။"
+
+#. Translators: The title of an error message.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:55
+msgid "Error"
+msgstr "အမှား"
+
+#. Translators: The first choice of the country setting, with the country of the Windows region settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:72
+#, python-brace-format
+msgid "Automatic, from the Windows region ({country})"
+msgstr "အလိုအလျောက်၊ Windows ဒေသမှ ({country})"
+
+#. Translators: The choice of the country setting that shows international news services.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:74
+msgid "International"
+msgstr "နိုင်ငံတကာ"
+
+#. Translators: The label of the setting that chooses whose news sources are shown.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:81
+msgid "&Country:"
+msgstr "&နိုင်ငံ:"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:89
+msgid "Also show &international news services"
+msgstr "&နိုင်ငံတကာ သတင်းဝန်ဆောင်မှုများကိုလည်း ပြရန်"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:95
+msgid "&Refresh the feeds when the window is opened"
+msgstr "ဝင်းဒိုးဖွင့်သည့်အခါ ဖိဒ်များကို &ပြန်လည်ဆန်းသစ်ရန်"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:100
+msgid "&Items per feed:"
+msgstr "ဖိဒ်တစ်ခုစီရှိ &အရေအတွက်:"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:108
+msgid "Number of &top stories:"
+msgstr "ထိပ်တန်းသတင်း &အရေအတွက်:"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:116
+msgid "Use the &built-in sources"
+msgstr "&မူလပါဝင်သော ရင်းမြစ်များကို သုံးရန်"
+
+#. Translators: The label of the list of custom sources in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:121
+msgid "&Custom sources:"
+msgstr "&ကိုယ်ပိုင် ရင်းမြစ်များ:"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:132
+msgid "&Add..."
+msgstr "&ထည့်ရန်..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:135
+msgid "Re&move"
+msgstr "&ဖယ်ရှားရန်"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:138
+msgid "&Edit..."
+msgstr "&ပြင်ဆင်ရန်..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:141
+msgid "Move &up"
+msgstr "&အပေါ်သို့ ရွှေ့ရန်"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:144
+msgid "Move &down"
+msgstr "&အောက်သို့ ရွှေ့ရန်"
+
+#. Translators: The title of the dialog for adding a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:192
+msgid "Add source"
+msgstr "ရင်းမြစ် ထည့်ရန်"
+
+#. Translators: The title of the dialog for editing a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:203
+msgid "Edit source"
+msgstr "ရင်းမြစ် ပြင်ဆင်ရန်"

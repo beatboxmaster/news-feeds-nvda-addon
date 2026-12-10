@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Fils d&#x27;actualités</title>
+</head>
+<body>
+<h1>Fils d&#x27;actualités</h1>
+<p>Ce module complémentaire vous permet de lire les journaux et services d&#x27;information de votre pays depuis une seule fenêtre. Il contient des sources intégrées pour chaque pays, et vous choisissez votre pays dans les paramètres de NVDA.</p>
+
+<h2>Ouvrir la fenêtre</h2>
+<p>Appuyez sur NVDA+Alt+N, ou choisissez Fils d&#x27;actualités dans le sous-menu Outils du menu NVDA. Vous pouvez modifier ce raccourci dans le dialogue Gestes de commandes, sous la catégorie Fils d&#x27;actualités.</p>
+
+<h2>La fenêtre principale</h2>
+<p>La touche Tab parcourt ces contrôles dans l&#x27;ordre :</p>
+<ol>
+<li>Sources et articles : une arborescence. La première branche est À la une, suivie d&#x27;une branche par source d&#x27;information. Appuyez sur Flèche droite pour développer une branche et sur Flèche bas pour parcourir ses articles. Appuyez sur Entrée sur un article pour aller à son texte.</li>
+<li>Article : un champ en lecture seule contenant le texte de l&#x27;article sélectionné. Le résumé du fil s&#x27;affiche aussitôt, puis est remplacé peu après par l&#x27;article complet, lorsque le site de la source le permet.</li>
+<li>Effacer : vide le champ Article et désélectionne l&#x27;article.</li>
+<li>Fermer : ferme la fenêtre. Échap fait de même.</li>
+<li>Rechercher des articles : tapez un ou plusieurs mots-clés et appuyez sur Entrée. L&#x27;arborescence n&#x27;affiche alors que les articles dont le titre ou le résumé contient tous les mots-clés. Videz le champ et appuyez sur Entrée pour tout afficher à nouveau.</li>
+<li>Actualiser : télécharge à nouveau tous les fils.</li>
+</ol>
+
+<h2>Paramètres</h2>
+<p>Ouvrez le menu NVDA, Préférences, Paramètres, et choisissez la catégorie Fils d&#x27;actualités.</p>
+<ul>
+<li>Pays : le pays dont les journaux et services d&#x27;information sont affichés. Le premier choix, Automatique, utilise le pays défini dans les paramètres de région de Windows. Le deuxième choix, International, affiche des services d&#x27;information mondiaux comme la BBC, Al Jazeera, Reuters et l&#x27;Associated Press. Tous les pays suivent par ordre alphabétique ; appuyez sur la première lettre du nom d&#x27;un pays pour y aller. Les noms des pays sont affichés dans la langue de NVDA et triés selon ses règles alphabétiques, afin que les lettres accentuées et les autres lettres particulières se trouvent là où vous les attendez.</li>
+<li>Afficher aussi les services d&#x27;information internationaux : ajoute les sources internationales après celles de votre pays.</li>
+<li>Actualiser les fils à l&#x27;ouverture de la fenêtre : si cette case est décochée, la fenêtre se rouvre avec les articles de la dernière fois, et vous actualisez avec le bouton Actualiser. Changer de pays télécharge toujours les fils à nouveau.</li>
+<li>Éléments par fil : le nombre d&#x27;articles affichés pour chaque source, de 5 à 200. Beaucoup de sources publient moins d&#x27;articles dans leur fil que ce maximum.</li>
+<li>Nombre d&#x27;articles à la une : le nombre d&#x27;articles de la branche À la une, de 5 à 200.</li>
+<li>Utiliser les sources intégrées : décochez pour ne voir que vos propres sources. Cette option n&#x27;est disponible que si vous avez ajouté au moins une source personnalisée.</li>
+<li>Sources personnalisées : vos propres fils RSS ou Atom, avec les boutons Ajouter, Supprimer, Modifier, Monter et Descendre. Les sources personnalisées sont affichées quel que soit le pays choisi.</li>
+</ul>
+
+<h2>Remarques</h2>
+<ul>
+<li>Beaucoup de journaux ne publient plus leurs propres fils RSS. Leurs titres proviennent de Google News, et pour ceux-ci seuls le titre et un lien sont disponibles. La dernière source de chaque pays, Google News suivi du nom du pays, contient les articles sur ce pays de toutes les publications suivies par Google News.</li>
+<li>Certaines sources réservent leurs articles aux abonnés ou bloquent la lecture automatique. Pour ces articles, le résumé est affiché à la place de l&#x27;article complet.</li>
+<li>Ce module s&#x27;appelait auparavant Indonesian Newspapers. Si vous l&#x27;utilisiez, supprimez Indonesian Newspapers dans l&#x27;Add-on Store après avoir installé Fils d&#x27;actualités, car les deux utilisent le même raccourci. Vos sources personnalisées sont conservées.</li>
+</ul>
+</body>
+</html>

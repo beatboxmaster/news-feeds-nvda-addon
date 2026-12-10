@@ -1,0 +1,7 @@
+# Built by build.py
+*.nvda-addon
+# Compiled from each nvda.po by tools/locales.py compile, which build.py runs
+*.mo
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,1039 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsFeeds\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Translators: The name of the add-on, used for its menu item, window and input gestures category.
+#. Translators: The title of the main window of the add-on.
+#. Translators: The name of the add-on's category in the NVDA settings dialog.
+#: addon/globalPlugins/newsFeeds/__init__.py:21
+#: addon/globalPlugins/newsFeeds/newsDialog.py:53
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:61
+msgid "News Feeds"
+msgstr "新闻源"
+
+#. Translators: The label of the add-on's item in the NVDA Tools menu.
+#: addon/globalPlugins/newsFeeds/__init__.py:39
+msgid "&News Feeds..."
+msgstr "新闻源(&N)..."
+
+#. Translators: The description of the command that opens the add-on's window.
+#: addon/globalPlugins/newsFeeds/__init__.py:64
+msgid "Opens the News Feeds window"
+msgstr "打开新闻源窗口"
+
+#: addon/globalPlugins/newsFeeds/countries.py:130
+msgid "Afghanistan"
+msgstr "阿富汗"
+
+#: addon/globalPlugins/newsFeeds/countries.py:137
+msgid "Albania"
+msgstr "阿尔巴尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:141
+msgid "Algeria"
+msgstr "阿尔及利亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:148
+msgid "Andorra"
+msgstr "安道尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:152
+msgid "Angola"
+msgstr "安哥拉"
+
+#: addon/globalPlugins/newsFeeds/countries.py:159
+msgid "Antigua and Barbuda"
+msgstr "安提瓜和巴布达"
+
+#: addon/globalPlugins/newsFeeds/countries.py:163
+msgid "Argentina"
+msgstr "阿根廷"
+
+#: addon/globalPlugins/newsFeeds/countries.py:172
+msgid "Armenia"
+msgstr "亚美尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:180
+msgid "Australia"
+msgstr "澳大利亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:189
+msgid "Austria"
+msgstr "奥地利"
+
+#: addon/globalPlugins/newsFeeds/countries.py:197
+msgid "Azerbaijan"
+msgstr "阿塞拜疆"
+
+#: addon/globalPlugins/newsFeeds/countries.py:205
+msgid "Bahamas"
+msgstr "巴哈马"
+
+#: addon/globalPlugins/newsFeeds/countries.py:211
+msgid "Bahrain"
+msgstr "巴林"
+
+#: addon/globalPlugins/newsFeeds/countries.py:218
+msgid "Bangladesh"
+msgstr "孟加拉国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:228
+msgid "Barbados"
+msgstr "巴巴多斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:231
+msgid "Belarus"
+msgstr "白俄罗斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:239
+msgid "Belgium"
+msgstr "比利时"
+
+#: addon/globalPlugins/newsFeeds/countries.py:249
+msgid "Belize"
+msgstr "伯利兹"
+
+#: addon/globalPlugins/newsFeeds/countries.py:253
+msgid "Benin"
+msgstr "贝宁"
+
+#: addon/globalPlugins/newsFeeds/countries.py:259
+msgid "Bhutan"
+msgstr "不丹"
+
+#: addon/globalPlugins/newsFeeds/countries.py:264
+msgid "Bolivia"
+msgstr "玻利维亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:272
+msgid "Bosnia and Herzegovina"
+msgstr "波斯尼亚和黑塞哥维那"
+
+#: addon/globalPlugins/newsFeeds/countries.py:280
+msgid "Botswana"
+msgstr "博茨瓦纳"
+
+#: addon/globalPlugins/newsFeeds/countries.py:287
+msgid "Brazil"
+msgstr "巴西"
+
+#: addon/globalPlugins/newsFeeds/countries.py:297
+msgid "Brunei"
+msgstr "文莱"
+
+#: addon/globalPlugins/newsFeeds/countries.py:302
+msgid "Bulgaria"
+msgstr "保加利亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:312
+msgid "Burkina Faso"
+msgstr "布基纳法索"
+
+#: addon/globalPlugins/newsFeeds/countries.py:319
+msgid "Burundi"
+msgstr "布隆迪"
+
+#: addon/globalPlugins/newsFeeds/countries.py:324
+msgid "Cabo Verde"
+msgstr "佛得角"
+
+#: addon/globalPlugins/newsFeeds/countries.py:330
+msgid "Cambodia"
+msgstr "柬埔寨"
+
+#: addon/globalPlugins/newsFeeds/countries.py:337
+msgid "Cameroon"
+msgstr "喀麦隆"
+
+#: addon/globalPlugins/newsFeeds/countries.py:345
+msgid "Canada"
+msgstr "加拿大"
+
+#: addon/globalPlugins/newsFeeds/countries.py:356
+msgid "Central African Republic"
+msgstr "中非共和国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:361
+msgid "Chad"
+msgstr "乍得"
+
+#: addon/globalPlugins/newsFeeds/countries.py:367
+msgid "Chile"
+msgstr "智利"
+
+#: addon/globalPlugins/newsFeeds/countries.py:376
+msgid "China"
+msgstr "中国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:387
+msgid "Colombia"
+msgstr "哥伦比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:397
+msgid "Comoros"
+msgstr "科摩罗"
+
+#: addon/globalPlugins/newsFeeds/countries.py:403
+msgid "Congo"
+msgstr "刚果（布）"
+
+#: addon/globalPlugins/newsFeeds/countries.py:408
+msgid "Congo (Democratic Republic)"
+msgstr "刚果（金）"
+
+#: addon/globalPlugins/newsFeeds/countries.py:415
+msgid "Costa Rica"
+msgstr "哥斯达黎加"
+
+#: addon/globalPlugins/newsFeeds/countries.py:424
+msgid "Côte d'Ivoire"
+msgstr "科特迪瓦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:432
+msgid "Croatia"
+msgstr "克罗地亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:441
+msgid "Cuba"
+msgstr "古巴"
+
+#: addon/globalPlugins/newsFeeds/countries.py:450
+msgid "Cyprus"
+msgstr "塞浦路斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:458
+msgid "Czechia"
+msgstr "捷克"
+
+#: addon/globalPlugins/newsFeeds/countries.py:468
+msgid "Denmark"
+msgstr "丹麦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:477
+msgid "Djibouti"
+msgstr "吉布提"
+
+#: addon/globalPlugins/newsFeeds/countries.py:482
+msgid "Dominica"
+msgstr "多米尼克"
+
+#: addon/globalPlugins/newsFeeds/countries.py:486
+msgid "Dominican Republic"
+msgstr "多米尼加共和国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:495
+msgid "Ecuador"
+msgstr "厄瓜多尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:503
+msgid "Egypt"
+msgstr "埃及"
+
+#: addon/globalPlugins/newsFeeds/countries.py:514
+msgid "El Salvador"
+msgstr "萨尔瓦多"
+
+#: addon/globalPlugins/newsFeeds/countries.py:522
+msgid "Equatorial Guinea"
+msgstr "赤道几内亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:527
+msgid "Eritrea"
+msgstr "厄立特里亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:530
+msgid "Estonia"
+msgstr "爱沙尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:538
+msgid "Eswatini"
+msgstr "斯威士兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:542
+msgid "Ethiopia"
+msgstr "埃塞俄比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:551
+msgid "Fiji"
+msgstr "斐济"
+
+#: addon/globalPlugins/newsFeeds/countries.py:559
+msgid "Finland"
+msgstr "芬兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:568
+msgid "France"
+msgstr "法国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:580
+msgid "Gabon"
+msgstr "加蓬"
+
+#: addon/globalPlugins/newsFeeds/countries.py:588
+msgid "Gambia"
+msgstr "冈比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:594
+msgid "Georgia"
+msgstr "格鲁吉亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:602
+msgid "Germany"
+msgstr "德国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:614
+msgid "Ghana"
+msgstr "加纳"
+
+#: addon/globalPlugins/newsFeeds/countries.py:624
+msgid "Greece"
+msgstr "希腊"
+
+#: addon/globalPlugins/newsFeeds/countries.py:635
+msgid "Grenada"
+msgstr "格林纳达"
+
+#: addon/globalPlugins/newsFeeds/countries.py:640
+msgid "Guatemala"
+msgstr "危地马拉"
+
+#: addon/globalPlugins/newsFeeds/countries.py:649
+msgid "Guinea"
+msgstr "几内亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:657
+msgid "Guinea-Bissau"
+msgstr "几内亚比绍"
+
+#: addon/globalPlugins/newsFeeds/countries.py:661
+msgid "Guyana"
+msgstr "圭亚那"
+
+#: addon/globalPlugins/newsFeeds/countries.py:668
+msgid "Haiti"
+msgstr "海地"
+
+#: addon/globalPlugins/newsFeeds/countries.py:676
+msgid "Honduras"
+msgstr "洪都拉斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:685
+msgid "Hong Kong"
+msgstr "中国香港"
+
+#: addon/globalPlugins/newsFeeds/countries.py:695
+msgid "Hungary"
+msgstr "匈牙利"
+
+#: addon/globalPlugins/newsFeeds/countries.py:706
+msgid "Iceland"
+msgstr "冰岛"
+
+#: addon/globalPlugins/newsFeeds/countries.py:715
+msgid "India"
+msgstr "印度"
+
+#: addon/globalPlugins/newsFeeds/countries.py:730
+msgid "Indonesia"
+msgstr "印度尼西亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:760
+msgid "Iran"
+msgstr "伊朗"
+
+#: addon/globalPlugins/newsFeeds/countries.py:770
+msgid "Iraq"
+msgstr "伊拉克"
+
+#: addon/globalPlugins/newsFeeds/countries.py:779
+msgid "Ireland"
+msgstr "爱尔兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:788
+msgid "Israel"
+msgstr "以色列"
+
+#: addon/globalPlugins/newsFeeds/countries.py:799
+msgid "Italy"
+msgstr "意大利"
+
+#: addon/globalPlugins/newsFeeds/countries.py:811
+msgid "Jamaica"
+msgstr "牙买加"
+
+#: addon/globalPlugins/newsFeeds/countries.py:819
+msgid "Japan"
+msgstr "日本"
+
+#: addon/globalPlugins/newsFeeds/countries.py:831
+msgid "Jordan"
+msgstr "约旦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:841
+msgid "Kazakhstan"
+msgstr "哈萨克斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:850
+msgid "Kenya"
+msgstr "肯尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:861
+msgid "Kiribati"
+msgstr "基里巴斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:865
+msgid "Kosovo"
+msgstr "科索沃"
+
+#: addon/globalPlugins/newsFeeds/countries.py:874
+msgid "Kuwait"
+msgstr "科威特"
+
+#: addon/globalPlugins/newsFeeds/countries.py:883
+msgid "Kyrgyzstan"
+msgstr "吉尔吉斯斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:891
+msgid "Laos"
+msgstr "老挝"
+
+#: addon/globalPlugins/newsFeeds/countries.py:896
+msgid "Latvia"
+msgstr "拉脱维亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:905
+msgid "Lebanon"
+msgstr "黎巴嫩"
+
+#: addon/globalPlugins/newsFeeds/countries.py:915
+msgid "Lesotho"
+msgstr "莱索托"
+
+#: addon/globalPlugins/newsFeeds/countries.py:920
+msgid "Liberia"
+msgstr "利比里亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:927
+msgid "Libya"
+msgstr "利比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:935
+msgid "Liechtenstein"
+msgstr "列支敦士登"
+
+#: addon/globalPlugins/newsFeeds/countries.py:939
+msgid "Lithuania"
+msgstr "立陶宛"
+
+#: addon/globalPlugins/newsFeeds/countries.py:947
+msgid "Luxembourg"
+msgstr "卢森堡"
+
+#: addon/globalPlugins/newsFeeds/countries.py:955
+msgid "Macau"
+msgstr "中国澳门"
+
+#: addon/globalPlugins/newsFeeds/countries.py:961
+msgid "Madagascar"
+msgstr "马达加斯加"
+
+#: addon/globalPlugins/newsFeeds/countries.py:968
+msgid "Malawi"
+msgstr "马拉维"
+
+#: addon/globalPlugins/newsFeeds/countries.py:974
+msgid "Malaysia"
+msgstr "马来西亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:987
+msgid "Maldives"
+msgstr "马尔代夫"
+
+#: addon/globalPlugins/newsFeeds/countries.py:994
+msgid "Mali"
+msgstr "马里"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1002
+msgid "Malta"
+msgstr "马耳他"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1011
+msgid "Marshall Islands"
+msgstr "马绍尔群岛"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1016
+msgid "Mauritania"
+msgstr "毛里塔尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1023
+msgid "Mauritius"
+msgstr "毛里求斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1030
+msgid "Mexico"
+msgstr "墨西哥"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1042
+msgid "Micronesia"
+msgstr "密克罗尼西亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1047
+msgid "Moldova"
+msgstr "摩尔多瓦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1057
+msgid "Monaco"
+msgstr "摩纳哥"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1062
+msgid "Mongolia"
+msgstr "蒙古"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1066
+msgid "Montenegro"
+msgstr "黑山"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1074
+msgid "Morocco"
+msgstr "摩洛哥"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1085
+msgid "Mozambique"
+msgstr "莫桑比克"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1092
+msgid "Myanmar"
+msgstr "缅甸"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1099
+msgid "Namibia"
+msgstr "纳米比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1107
+msgid "Nauru"
+msgstr "瑙鲁"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1111
+msgid "Nepal"
+msgstr "尼泊尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1121
+msgid "Netherlands"
+msgstr "荷兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1134
+msgid "New Zealand"
+msgstr "新西兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1144
+msgid "Nicaragua"
+msgstr "尼加拉瓜"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1152
+msgid "Niger"
+msgstr "尼日尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1159
+msgid "Nigeria"
+msgstr "尼日利亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1172
+msgid "North Korea"
+msgstr "朝鲜"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1177
+msgid "North Macedonia"
+msgstr "北马其顿"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1186
+msgid "Norway"
+msgstr "挪威"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1195
+msgid "Oman"
+msgstr "阿曼"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1203
+msgid "Pakistan"
+msgstr "巴基斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1215
+msgid "Palau"
+msgstr "帕劳"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1220
+msgid "Palestine"
+msgstr "巴勒斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1229
+msgid "Panama"
+msgstr "巴拿马"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1237
+msgid "Papua New Guinea"
+msgstr "巴布亚新几内亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1245
+msgid "Paraguay"
+msgstr "巴拉圭"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1253
+msgid "Peru"
+msgstr "秘鲁"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1263
+msgid "Philippines"
+msgstr "菲律宾"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1275
+msgid "Poland"
+msgstr "波兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1287
+msgid "Portugal"
+msgstr "葡萄牙"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1299
+msgid "Puerto Rico"
+msgstr "波多黎各"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1307
+msgid "Qatar"
+msgstr "卡塔尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1317
+msgid "Romania"
+msgstr "罗马尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1328
+msgid "Russia"
+msgstr "俄罗斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1342
+msgid "Rwanda"
+msgstr "卢旺达"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1348
+msgid "Saint Kitts and Nevis"
+msgstr "圣基茨和尼维斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1354
+msgid "Saint Lucia"
+msgstr "圣卢西亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1360
+msgid "Saint Vincent and the Grenadines"
+msgstr "圣文森特和格林纳丁斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1367
+msgid "Samoa"
+msgstr "萨摩亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1373
+msgid "San Marino"
+msgstr "圣马力诺"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1379
+msgid "São Tomé and Príncipe"
+msgstr "圣多美和普林西比"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1383
+msgid "Saudi Arabia"
+msgstr "沙特阿拉伯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1396
+msgid "Senegal"
+msgstr "塞内加尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1406
+msgid "Serbia"
+msgstr "塞尔维亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1419
+msgid "Seychelles"
+msgstr "塞舌尔"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1423
+msgid "Sierra Leone"
+msgstr "塞拉利昂"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1430
+msgid "Singapore"
+msgstr "新加坡"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1440
+msgid "Slovakia"
+msgstr "斯洛伐克"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1451
+msgid "Slovenia"
+msgstr "斯洛文尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1461
+msgid "Solomon Islands"
+msgstr "所罗门群岛"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1468
+msgid "Somalia"
+msgstr "索马里"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1477
+msgid "South Africa"
+msgstr "南非"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1488
+msgid "South Korea"
+msgstr "韩国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1500
+msgid "South Sudan"
+msgstr "南苏丹"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1506
+msgid "Spain"
+msgstr "西班牙"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1520
+msgid "Sri Lanka"
+msgstr "斯里兰卡"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1531
+msgid "Sudan"
+msgstr "苏丹"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1538
+msgid "Suriname"
+msgstr "苏里南"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1546
+msgid "Sweden"
+msgstr "瑞典"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1556
+msgid "Switzerland"
+msgstr "瑞士"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1569
+msgid "Syria"
+msgstr "叙利亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1577
+msgid "Taiwan"
+msgstr "台湾"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1589
+msgid "Tajikistan"
+msgstr "塔吉克斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1596
+msgid "Tanzania"
+msgstr "坦桑尼亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1604
+msgid "Thailand"
+msgstr "泰国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1615
+msgid "Timor-Leste"
+msgstr "东帝汶"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1618
+msgid "Togo"
+msgstr "多哥"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1623
+msgid "Tonga"
+msgstr "汤加"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1628
+msgid "Trinidad and Tobago"
+msgstr "特立尼达和多巴哥"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1634
+msgid "Tunisia"
+msgstr "突尼斯"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1645
+msgid "Türkiye"
+msgstr "土耳其"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1659
+msgid "Turkmenistan"
+msgstr "土库曼斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1666
+msgid "Tuvalu"
+msgstr "图瓦卢"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1670
+msgid "Uganda"
+msgstr "乌干达"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1679
+msgid "Ukraine"
+msgstr "乌克兰"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1692
+msgid "United Arab Emirates"
+msgstr "阿拉伯联合酋长国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1703
+msgid "United Kingdom"
+msgstr "英国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1718
+msgid "United States"
+msgstr "美国"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1736
+msgid "Uruguay"
+msgstr "乌拉圭"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1746
+msgid "Uzbekistan"
+msgstr "乌兹别克斯坦"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1755
+msgid "Vanuatu"
+msgstr "瓦努阿图"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1761
+msgid "Vatican City"
+msgstr "梵蒂冈"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1766
+msgid "Venezuela"
+msgstr "委内瑞拉"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1777
+msgid "Vietnam"
+msgstr "越南"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1790
+msgid "Yemen"
+msgstr "也门"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1798
+msgid "Zambia"
+msgstr "赞比亚"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1807
+msgid "Zimbabwe"
+msgstr "津巴布韦"
+
+#. Translators: The label of the tree of news sources and stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:67
+msgid "&Sources and stories:"
+msgstr "来源和新闻(&S):"
+
+#. Translators: The label of the read-only field containing the text of the selected story.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:80
+msgid "S&tory:"
+msgstr "新闻内容(&T):"
+
+#. Translators: The label of the button that empties the story field.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:92
+msgid "C&lear"
+msgstr "清除(&L)"
+
+#. Translators: The label of the button that closes the window.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:97
+msgid "&Close"
+msgstr "关闭(&C)"
+
+#. Translators: The label of the field used to search the stories for a keyword.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:105
+msgid "&Search stories (press Enter to search):"
+msgstr "搜索新闻(按 Enter 键搜索)(&S):"
+
+#. Translators: The label of the button that downloads the feeds again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:113
+msgid "&Refresh"
+msgstr "刷新(&R)"
+
+#. Translators: Shown in the tree while the feeds are being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:128
+msgid "Loading the news, please wait..."
+msgstr "正在加载新闻，请稍候..."
+
+#. Translators: The name of the tree branch containing the top stories of all sources.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:174
+msgid "Top stories"
+msgstr "头条新闻"
+
+#. Translators: The label of a news source whose feed could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:189
+#, python-brace-format
+msgid "{name} (unavailable)"
+msgstr "{name}（不可用）"
+
+#. Translators: The label of a news source in the tree, with its number of stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:192
+#, python-brace-format
+msgid "{name} ({count})"
+msgstr "{name}（{count}）"
+
+#. Translators: The label of a story in the top stories branch.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:198
+#, python-brace-format
+msgid "{title}, {source}"
+msgstr "{title}，{source}"
+
+#. Translators: Shown in the tree when a search finds nothing.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:208
+msgid "No stories found"
+msgstr "未找到新闻"
+
+#. Translators: Shown in the story field when the feed of the selected source failed to download.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:225
+#, python-brace-format
+msgid "This feed could not be loaded: {error}"
+msgstr "无法加载此新闻源：{error}"
+
+#. Translators: Shown below the summary of a story while its full text is being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:264
+msgid "Loading the full article..."
+msgstr "正在加载全文..."
+
+#. Translators: Shown below the summary of a story when its full text could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:267
+msgid "The full article is not available, only the summary is shown."
+msgstr "无法获取全文，仅显示摘要。"
+
+#. Translators: Announced when the full text of a story replaces its summary.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:291
+msgid "Full article loaded"
+msgstr "全文已加载"
+
+#. Translators: Announced when the search field is emptied and all stories are shown again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:311
+msgid "Showing all stories"
+msgstr "显示所有新闻"
+
+#. Translators: Announced after a search, with the number of stories that match.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:317
+#, python-brace-format
+msgid "Stories found: {count}"
+msgstr "找到的新闻：{count}"
+
+#. Translators: Announced when the feeds start downloading.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:324
+msgid "Refreshing feeds..."
+msgstr "正在刷新新闻源..."
+
+#. Translators: Announced when the feeds have been downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:348
+#, python-brace-format
+msgid "{count} stories loaded from {loaded} of {total} sources"
+msgstr "已从 {total} 个来源中的 {loaded} 个加载 {count} 条新闻"
+
+#. Translators: The label of the field for the name of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:25
+msgid "&Name:"
+msgstr "名称(&N):"
+
+#. Translators: The label of the field for the address of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:27
+msgid "&Feed address (RSS or Atom):"
+msgstr "新闻源地址（RSS 或 Atom）(&F):"
+
+#. Translators: An error shown when a custom source has no name.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:46
+msgid "Please enter a name for this source."
+msgstr "请输入此来源的名称。"
+
+#. Translators: An error shown when the address of a custom source is not a web address.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:49
+msgid "Please enter the web address of an RSS or Atom feed."
+msgstr "请输入 RSS 或 Atom 新闻源的网址。"
+
+#. Translators: The title of an error message.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:55
+msgid "Error"
+msgstr "错误"
+
+#. Translators: The first choice of the country setting, with the country of the Windows region settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:72
+#, python-brace-format
+msgid "Automatic, from the Windows region ({country})"
+msgstr "自动，根据 Windows 区域设置（{country}）"
+
+#. Translators: The choice of the country setting that shows international news services.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:74
+msgid "International"
+msgstr "国际"
+
+#. Translators: The label of the setting that chooses whose news sources are shown.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:81
+msgid "&Country:"
+msgstr "国家/地区(&C):"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:89
+msgid "Also show &international news services"
+msgstr "同时显示国际新闻服务(&I)"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:95
+msgid "&Refresh the feeds when the window is opened"
+msgstr "打开窗口时刷新新闻源(&R)"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:100
+msgid "&Items per feed:"
+msgstr "每个新闻源的条目数(&I):"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:108
+msgid "Number of &top stories:"
+msgstr "头条新闻数量(&T):"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:116
+msgid "Use the &built-in sources"
+msgstr "使用内置来源(&B)"
+
+#. Translators: The label of the list of custom sources in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:121
+msgid "&Custom sources:"
+msgstr "自定义来源(&C):"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:132
+msgid "&Add..."
+msgstr "添加(&A)..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:135
+msgid "Re&move"
+msgstr "删除(&M)"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:138
+msgid "&Edit..."
+msgstr "编辑(&E)..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:141
+msgid "Move &up"
+msgstr "上移(&U)"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:144
+msgid "Move &down"
+msgstr "下移(&D)"
+
+#. Translators: The title of the dialog for adding a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:192
+msgid "Add source"
+msgstr "添加来源"
+
+#. Translators: The title of the dialog for editing a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:203
+msgid "Edit source"
+msgstr "编辑来源"

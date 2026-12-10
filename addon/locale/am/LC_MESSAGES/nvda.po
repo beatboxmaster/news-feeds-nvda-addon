@@ -1,0 +1,1039 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsFeeds\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Translators: The name of the add-on, used for its menu item, window and input gestures category.
+#. Translators: The title of the main window of the add-on.
+#. Translators: The name of the add-on's category in the NVDA settings dialog.
+#: addon/globalPlugins/newsFeeds/__init__.py:21
+#: addon/globalPlugins/newsFeeds/newsDialog.py:53
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:61
+msgid "News Feeds"
+msgstr "የዜና ምግቦች"
+
+#. Translators: The label of the add-on's item in the NVDA Tools menu.
+#: addon/globalPlugins/newsFeeds/__init__.py:39
+msgid "&News Feeds..."
+msgstr "&የዜና ምግቦች..."
+
+#. Translators: The description of the command that opens the add-on's window.
+#: addon/globalPlugins/newsFeeds/__init__.py:64
+msgid "Opens the News Feeds window"
+msgstr "የዜና ምግቦች መስኮትን ይከፍታል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:130
+msgid "Afghanistan"
+msgstr "አፍጋኒስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:137
+msgid "Albania"
+msgstr "አልባኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:141
+msgid "Algeria"
+msgstr "አልጄሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:148
+msgid "Andorra"
+msgstr "አንዶራ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:152
+msgid "Angola"
+msgstr "አንጐላ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:159
+msgid "Antigua and Barbuda"
+msgstr "አንቲጓ እና ባሩዳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:163
+msgid "Argentina"
+msgstr "አርጀንቲና"
+
+#: addon/globalPlugins/newsFeeds/countries.py:172
+msgid "Armenia"
+msgstr "አርሜኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:180
+msgid "Australia"
+msgstr "አውስትራልያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:189
+msgid "Austria"
+msgstr "ኦስትሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:197
+msgid "Azerbaijan"
+msgstr "አዘርባጃን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:205
+msgid "Bahamas"
+msgstr "ባሃማስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:211
+msgid "Bahrain"
+msgstr "ባህሬን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:218
+msgid "Bangladesh"
+msgstr "ባንግላዲሽ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:228
+msgid "Barbados"
+msgstr "ባርቤዶስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:231
+msgid "Belarus"
+msgstr "ቤላሩስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:239
+msgid "Belgium"
+msgstr "ቤልጄም"
+
+#: addon/globalPlugins/newsFeeds/countries.py:249
+msgid "Belize"
+msgstr "በሊዝ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:253
+msgid "Benin"
+msgstr "ቤኒን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:259
+msgid "Bhutan"
+msgstr "ቡህታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:264
+msgid "Bolivia"
+msgstr "ቦሊቪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:272
+msgid "Bosnia and Herzegovina"
+msgstr "ቦስኒያ እና ሄርዞጎቪኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:280
+msgid "Botswana"
+msgstr "ቦትስዋና"
+
+#: addon/globalPlugins/newsFeeds/countries.py:287
+msgid "Brazil"
+msgstr "ብራዚል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:297
+msgid "Brunei"
+msgstr "ብሩኒ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:302
+msgid "Bulgaria"
+msgstr "ቡልጌሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:312
+msgid "Burkina Faso"
+msgstr "ቡርኪና ፋሶ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:319
+msgid "Burundi"
+msgstr "ብሩንዲ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:324
+msgid "Cabo Verde"
+msgstr "ኬፕ ቬርዴ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:330
+msgid "Cambodia"
+msgstr "ካምቦዲያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:337
+msgid "Cameroon"
+msgstr "ካሜሩን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:345
+msgid "Canada"
+msgstr "ካናዳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:356
+msgid "Central African Republic"
+msgstr "ማዕከላዊ አፍሪካ ሪፑብሊክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:361
+msgid "Chad"
+msgstr "ቻድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:367
+msgid "Chile"
+msgstr "ቺሊ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:376
+msgid "China"
+msgstr "ቻይና"
+
+#: addon/globalPlugins/newsFeeds/countries.py:387
+msgid "Colombia"
+msgstr "ኮሎምቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:397
+msgid "Comoros"
+msgstr "ኮሞሮስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:403
+msgid "Congo"
+msgstr "ኮንጎ ብራዛቪል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:408
+msgid "Congo (Democratic Republic)"
+msgstr "ኮንጎ-ኪንሻሳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:415
+msgid "Costa Rica"
+msgstr "ኮስታሪካ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:424
+msgid "Côte d'Ivoire"
+msgstr "ኮት ዲቯር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:432
+msgid "Croatia"
+msgstr "ክሮኤሽያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:441
+msgid "Cuba"
+msgstr "ኩባ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:450
+msgid "Cyprus"
+msgstr "ሳይፕረስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:458
+msgid "Czechia"
+msgstr "ቼቺያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:468
+msgid "Denmark"
+msgstr "ዴንማርክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:477
+msgid "Djibouti"
+msgstr "ጂቡቲ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:482
+msgid "Dominica"
+msgstr "ዶሚኒካ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:486
+msgid "Dominican Republic"
+msgstr "ዶመኒካን ሪፑብሊክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:495
+msgid "Ecuador"
+msgstr "ኢኳዶር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:503
+msgid "Egypt"
+msgstr "ግብጽ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:514
+msgid "El Salvador"
+msgstr "ኤል ሳልቫዶር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:522
+msgid "Equatorial Guinea"
+msgstr "ኢኳቶሪያል ጊኒ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:527
+msgid "Eritrea"
+msgstr "ኤርትራ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:530
+msgid "Estonia"
+msgstr "ኤስቶኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:538
+msgid "Eswatini"
+msgstr "ሱዋዚላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:542
+msgid "Ethiopia"
+msgstr "ኢትዮጵያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:551
+msgid "Fiji"
+msgstr "ፊጂ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:559
+msgid "Finland"
+msgstr "ፊንላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:568
+msgid "France"
+msgstr "ፈረንሳይ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:580
+msgid "Gabon"
+msgstr "ጋቦን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:588
+msgid "Gambia"
+msgstr "ጋምቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:594
+msgid "Georgia"
+msgstr "ጆርጂያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:602
+msgid "Germany"
+msgstr "ጀርመን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:614
+msgid "Ghana"
+msgstr "ጋና"
+
+#: addon/globalPlugins/newsFeeds/countries.py:624
+msgid "Greece"
+msgstr "ግሪክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:635
+msgid "Grenada"
+msgstr "ግሬናዳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:640
+msgid "Guatemala"
+msgstr "ጉዋቲማላ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:649
+msgid "Guinea"
+msgstr "ጊኒ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:657
+msgid "Guinea-Bissau"
+msgstr "ጊኒ ቢሳኦ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:661
+msgid "Guyana"
+msgstr "ጉያና"
+
+#: addon/globalPlugins/newsFeeds/countries.py:668
+msgid "Haiti"
+msgstr "ሀይቲ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:676
+msgid "Honduras"
+msgstr "ሆንዱራስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:685
+msgid "Hong Kong"
+msgstr "ሆንግ ኮንግ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:695
+msgid "Hungary"
+msgstr "ሀንጋሪ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:706
+msgid "Iceland"
+msgstr "አይስላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:715
+msgid "India"
+msgstr "ህንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:730
+msgid "Indonesia"
+msgstr "ኢንዶኔዢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:760
+msgid "Iran"
+msgstr "ኢራን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:770
+msgid "Iraq"
+msgstr "ኢራቅ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:779
+msgid "Ireland"
+msgstr "አየርላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:788
+msgid "Israel"
+msgstr "እስራኤል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:799
+msgid "Italy"
+msgstr "ጣሊያን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:811
+msgid "Jamaica"
+msgstr "ጃማይካ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:819
+msgid "Japan"
+msgstr "ጃፓን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:831
+msgid "Jordan"
+msgstr "ጆርዳን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:841
+msgid "Kazakhstan"
+msgstr "ካዛኪስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:850
+msgid "Kenya"
+msgstr "ኬንያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:861
+msgid "Kiribati"
+msgstr "ኪሪባቲ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:865
+msgid "Kosovo"
+msgstr "ኮሶቮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:874
+msgid "Kuwait"
+msgstr "ክዌት"
+
+#: addon/globalPlugins/newsFeeds/countries.py:883
+msgid "Kyrgyzstan"
+msgstr "ኪርጊስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:891
+msgid "Laos"
+msgstr "ላኦስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:896
+msgid "Latvia"
+msgstr "ላትቪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:905
+msgid "Lebanon"
+msgstr "ሊባኖስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:915
+msgid "Lesotho"
+msgstr "ሌሶቶ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:920
+msgid "Liberia"
+msgstr "ላይቤሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:927
+msgid "Libya"
+msgstr "ሊቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:935
+msgid "Liechtenstein"
+msgstr "ሊችተንስታይን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:939
+msgid "Lithuania"
+msgstr "ሊቱዌኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:947
+msgid "Luxembourg"
+msgstr "ሉክሰምበርግ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:955
+msgid "Macau"
+msgstr "ማካው"
+
+#: addon/globalPlugins/newsFeeds/countries.py:961
+msgid "Madagascar"
+msgstr "ማዳጋስካር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:968
+msgid "Malawi"
+msgstr "ማላዊ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:974
+msgid "Malaysia"
+msgstr "ማሌዢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:987
+msgid "Maldives"
+msgstr "ማልዲቭስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:994
+msgid "Mali"
+msgstr "ማሊ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1002
+msgid "Malta"
+msgstr "ማልታ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1011
+msgid "Marshall Islands"
+msgstr "ማርሻል አይላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1016
+msgid "Mauritania"
+msgstr "ሞሪቴኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1023
+msgid "Mauritius"
+msgstr "ሞሪሸስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1030
+msgid "Mexico"
+msgstr "ሜክሲኮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1042
+msgid "Micronesia"
+msgstr "ሚክሮኔዢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1047
+msgid "Moldova"
+msgstr "ሞልዶቫ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1057
+msgid "Monaco"
+msgstr "ሞናኮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1062
+msgid "Mongolia"
+msgstr "ሞንጎሊያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1066
+msgid "Montenegro"
+msgstr "ሞንተኔግሮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1074
+msgid "Morocco"
+msgstr "ሞሮኮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1085
+msgid "Mozambique"
+msgstr "ሞዛምቢክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1092
+msgid "Myanmar"
+msgstr "ማይናማር(በርማ)"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1099
+msgid "Namibia"
+msgstr "ናሚቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1107
+msgid "Nauru"
+msgstr "ናኡሩ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1111
+msgid "Nepal"
+msgstr "ኔፓል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1121
+msgid "Netherlands"
+msgstr "ኔዘርላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1134
+msgid "New Zealand"
+msgstr "ኒው ዚላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1144
+msgid "Nicaragua"
+msgstr "ኒካራጓ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1152
+msgid "Niger"
+msgstr "ኒጀር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1159
+msgid "Nigeria"
+msgstr "ናይጄሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1172
+msgid "North Korea"
+msgstr "ሰሜን ኮሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1177
+msgid "North Macedonia"
+msgstr "ሰሜን መቄዶንያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1186
+msgid "Norway"
+msgstr "ኖርዌይ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1195
+msgid "Oman"
+msgstr "ኦማን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1203
+msgid "Pakistan"
+msgstr "ፓኪስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1215
+msgid "Palau"
+msgstr "ፓላው"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1220
+msgid "Palestine"
+msgstr "ፍልስጤም"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1229
+msgid "Panama"
+msgstr "ፓናማ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1237
+msgid "Papua New Guinea"
+msgstr "ፓፑዋ ኒው ጊኒ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1245
+msgid "Paraguay"
+msgstr "ፓራጓይ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1253
+msgid "Peru"
+msgstr "ፔሩ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1263
+msgid "Philippines"
+msgstr "ፊሊፒንስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1275
+msgid "Poland"
+msgstr "ፖላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1287
+msgid "Portugal"
+msgstr "ፖርቱጋል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1299
+msgid "Puerto Rico"
+msgstr "ፖርታ ሪኮ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1307
+msgid "Qatar"
+msgstr "ኳታር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1317
+msgid "Romania"
+msgstr "ሮሜኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1328
+msgid "Russia"
+msgstr "ሩስያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1342
+msgid "Rwanda"
+msgstr "ሩዋንዳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1348
+msgid "Saint Kitts and Nevis"
+msgstr "ቅዱስ ኪትስ እና ኔቪስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1354
+msgid "Saint Lucia"
+msgstr "ሴንት ሉቺያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1360
+msgid "Saint Vincent and the Grenadines"
+msgstr "ቅዱስ ቪንሴንት እና ግሬናዲንስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1367
+msgid "Samoa"
+msgstr "ሳሞአ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1373
+msgid "San Marino"
+msgstr "ሳን ማሪኖ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1379
+msgid "São Tomé and Príncipe"
+msgstr "ሳኦ ቶሜ እና ፕሪንሲፔ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1383
+msgid "Saudi Arabia"
+msgstr "ሳውድአረቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1396
+msgid "Senegal"
+msgstr "ሴኔጋል"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1406
+msgid "Serbia"
+msgstr "ሰርብያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1419
+msgid "Seychelles"
+msgstr "ሲሼልስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1423
+msgid "Sierra Leone"
+msgstr "ሴራሊዮን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1430
+msgid "Singapore"
+msgstr "ሲንጋፖር"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1440
+msgid "Slovakia"
+msgstr "ስሎቫኪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1451
+msgid "Slovenia"
+msgstr "ስሎቬኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1461
+msgid "Solomon Islands"
+msgstr "ሰሎሞን ደሴት"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1468
+msgid "Somalia"
+msgstr "ሱማሌ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1477
+msgid "South Africa"
+msgstr "ደቡብ አፍሪካ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1488
+msgid "South Korea"
+msgstr "ደቡብ ኮሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1500
+msgid "South Sudan"
+msgstr "ደቡብ ሱዳን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1506
+msgid "Spain"
+msgstr "ስፔን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1520
+msgid "Sri Lanka"
+msgstr "ሲሪላንካ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1531
+msgid "Sudan"
+msgstr "ሱዳን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1538
+msgid "Suriname"
+msgstr "ሱሪናም"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1546
+msgid "Sweden"
+msgstr "ስዊድን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1556
+msgid "Switzerland"
+msgstr "ስዊዘርላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1569
+msgid "Syria"
+msgstr "ሲሪያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1577
+msgid "Taiwan"
+msgstr "ታይዋን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1589
+msgid "Tajikistan"
+msgstr "ታጃኪስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1596
+msgid "Tanzania"
+msgstr "ታንዛኒያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1604
+msgid "Thailand"
+msgstr "ታይላንድ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1615
+msgid "Timor-Leste"
+msgstr "ቲሞር ሌስቴ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1618
+msgid "Togo"
+msgstr "ቶጐ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1623
+msgid "Tonga"
+msgstr "ቶንጋ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1628
+msgid "Trinidad and Tobago"
+msgstr "ትሪናዳድ እና ቶቤጎ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1634
+msgid "Tunisia"
+msgstr "ቱኒዚያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1645
+msgid "Türkiye"
+msgstr "ቱርክ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1659
+msgid "Turkmenistan"
+msgstr "ቱርክሜኒስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1666
+msgid "Tuvalu"
+msgstr "ቱቫሉ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1670
+msgid "Uganda"
+msgstr "ዩጋንዳ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1679
+msgid "Ukraine"
+msgstr "ዩክሬን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1692
+msgid "United Arab Emirates"
+msgstr "የተባበሩት ዓረብ ኤምሬትስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1703
+msgid "United Kingdom"
+msgstr "ዩናይትድ ኪንግደም"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1718
+msgid "United States"
+msgstr "ዩናይትድ ስቴትስ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1736
+msgid "Uruguay"
+msgstr "ኡራጓይ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1746
+msgid "Uzbekistan"
+msgstr "ኡዝቤኪስታን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1755
+msgid "Vanuatu"
+msgstr "ቫኑአቱ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1761
+msgid "Vatican City"
+msgstr "ቫቲካን ከተማ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1766
+msgid "Venezuela"
+msgstr "ቬንዙዌላ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1777
+msgid "Vietnam"
+msgstr "ቬትናም"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1790
+msgid "Yemen"
+msgstr "የመን"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1798
+msgid "Zambia"
+msgstr "ዛምቢያ"
+
+#: addon/globalPlugins/newsFeeds/countries.py:1807
+msgid "Zimbabwe"
+msgstr "ዚምቧቤ"
+
+#. Translators: The label of the tree of news sources and stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:67
+msgid "&Sources and stories:"
+msgstr "&ምንጮች እና ዜናዎች:"
+
+#. Translators: The label of the read-only field containing the text of the selected story.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:80
+msgid "S&tory:"
+msgstr "&ዜና:"
+
+#. Translators: The label of the button that empties the story field.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:92
+msgid "C&lear"
+msgstr "&አጽዳ"
+
+#. Translators: The label of the button that closes the window.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:97
+msgid "&Close"
+msgstr "&ዝጋ"
+
+#. Translators: The label of the field used to search the stories for a keyword.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:105
+msgid "&Search stories (press Enter to search):"
+msgstr "ዜናዎችን &ፈልግ (ለመፈለግ Enter ይጫኑ):"
+
+#. Translators: The label of the button that downloads the feeds again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:113
+msgid "&Refresh"
+msgstr "አ&ድስ"
+
+#. Translators: Shown in the tree while the feeds are being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:128
+msgid "Loading the news, please wait..."
+msgstr "ዜናዎች በመጫን ላይ ናቸው፣ እባክዎ ይጠብቁ..."
+
+#. Translators: The name of the tree branch containing the top stories of all sources.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:174
+msgid "Top stories"
+msgstr "ዋና ዋና ዜናዎች"
+
+#. Translators: The label of a news source whose feed could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:189
+#, python-brace-format
+msgid "{name} (unavailable)"
+msgstr "{name} (አይገኝም)"
+
+#. Translators: The label of a news source in the tree, with its number of stories.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:192
+#, python-brace-format
+msgid "{name} ({count})"
+msgstr "{name} ({count})"
+
+#. Translators: The label of a story in the top stories branch.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:198
+#, python-brace-format
+msgid "{title}, {source}"
+msgstr "{title}፣ {source}"
+
+#. Translators: Shown in the tree when a search finds nothing.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:208
+msgid "No stories found"
+msgstr "ምንም ዜና አልተገኘም"
+
+#. Translators: Shown in the story field when the feed of the selected source failed to download.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:225
+#, python-brace-format
+msgid "This feed could not be loaded: {error}"
+msgstr "ይህ ምግብ ሊጫን አልቻለም: {error}"
+
+#. Translators: Shown below the summary of a story while its full text is being downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:264
+msgid "Loading the full article..."
+msgstr "ሙሉው ጽሑፍ በመጫን ላይ ነው..."
+
+#. Translators: Shown below the summary of a story when its full text could not be downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:267
+msgid "The full article is not available, only the summary is shown."
+msgstr "ሙሉው ጽሑፍ አይገኝም፣ ማጠቃለያው ብቻ ይታያል።"
+
+#. Translators: Announced when the full text of a story replaces its summary.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:291
+msgid "Full article loaded"
+msgstr "ሙሉው ጽሑፍ ተጭኗል"
+
+#. Translators: Announced when the search field is emptied and all stories are shown again.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:311
+msgid "Showing all stories"
+msgstr "ሁሉንም ዜናዎች በማሳየት ላይ"
+
+#. Translators: Announced after a search, with the number of stories that match.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:317
+#, python-brace-format
+msgid "Stories found: {count}"
+msgstr "የተገኙ ዜናዎች: {count}"
+
+#. Translators: Announced when the feeds start downloading.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:324
+msgid "Refreshing feeds..."
+msgstr "ምግቦችን በማደስ ላይ..."
+
+#. Translators: Announced when the feeds have been downloaded.
+#: addon/globalPlugins/newsFeeds/newsDialog.py:348
+#, python-brace-format
+msgid "{count} stories loaded from {loaded} of {total} sources"
+msgstr "ከ{total} ምንጮች ውስጥ ከ{loaded}ዱ {count} ዜናዎች ተጭነዋል"
+
+#. Translators: The label of the field for the name of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:25
+msgid "&Name:"
+msgstr "&ስም:"
+
+#. Translators: The label of the field for the address of a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:27
+msgid "&Feed address (RSS or Atom):"
+msgstr "የምግቡ &አድራሻ (RSS ወይም Atom):"
+
+#. Translators: An error shown when a custom source has no name.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:46
+msgid "Please enter a name for this source."
+msgstr "እባክዎ ለዚህ ምንጭ ስም ያስገቡ።"
+
+#. Translators: An error shown when the address of a custom source is not a web address.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:49
+msgid "Please enter the web address of an RSS or Atom feed."
+msgstr "እባክዎ የRSS ወይም Atom ምግብ የድር አድራሻ ያስገቡ።"
+
+#. Translators: The title of an error message.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:55
+msgid "Error"
+msgstr "ስህተት"
+
+#. Translators: The first choice of the country setting, with the country of the Windows region settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:72
+#, python-brace-format
+msgid "Automatic, from the Windows region ({country})"
+msgstr "ራስ-ሰር፣ ከWindows ክልል ({country})"
+
+#. Translators: The choice of the country setting that shows international news services.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:74
+msgid "International"
+msgstr "ዓለም አቀፍ"
+
+#. Translators: The label of the setting that chooses whose news sources are shown.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:81
+msgid "&Country:"
+msgstr "&አገር:"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:89
+msgid "Also show &international news services"
+msgstr "&ዓለም አቀፍ የዜና አገልግሎቶችንም አሳይ"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:95
+msgid "&Refresh the feeds when the window is opened"
+msgstr "መስኮቱ ሲከፈት ምግቦቹን &አድስ"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:100
+msgid "&Items per feed:"
+msgstr "በአንድ ምግብ &የሚታዩ ንጥሎች:"
+
+#. Translators: The label of a setting in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:108
+msgid "Number of &top stories:"
+msgstr "የዋና &ዜናዎች ብዛት:"
+
+#. Translators: The label of a checkbox in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:116
+msgid "Use the &built-in sources"
+msgstr "&አብሮ የተሰሩ ምንጮችን ተጠቀም"
+
+#. Translators: The label of the list of custom sources in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:121
+msgid "&Custom sources:"
+msgstr "&የራስዎ ምንጮች:"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:132
+msgid "&Add..."
+msgstr "&አክል..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:135
+msgid "Re&move"
+msgstr "&አስወግድ"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:138
+msgid "&Edit..."
+msgstr "&አርትዕ..."
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:141
+msgid "Move &up"
+msgstr "ወደ &ላይ አንቀሳቅስ"
+
+#. Translators: The label of a button in the add-on's settings.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:144
+msgid "Move &down"
+msgstr "ወደ &ታች አንቀሳቅስ"
+
+#. Translators: The title of the dialog for adding a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:192
+msgid "Add source"
+msgstr "ምንጭ አክል"
+
+#. Translators: The title of the dialog for editing a custom source.
+#: addon/globalPlugins/newsFeeds/settingsPanel.py:203
+msgid "Edit source"
+msgstr "ምንጭ አርትዕ"

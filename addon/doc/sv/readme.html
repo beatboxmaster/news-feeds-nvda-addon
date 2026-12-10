@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Nyhetsflöden</title>
+</head>
+<body>
+<h1>Nyhetsflöden</h1>
+<p>Med detta tillägg kan du läsa ditt lands tidningar och nyhetstjänster i ett enda fönster. Det har inbyggda källor för alla länder, och du väljer ditt land i NVDA:s inställningar.</p>
+
+<h2>Öppna fönstret</h2>
+<p>Tryck NVDA+Alt+N, eller välj Nyhetsflöden i undermenyn Verktyg i NVDA-menyn. Du kan ändra kortkommandot i dialogrutan Inmatningsgester, under kategorin Nyhetsflöden.</p>
+
+<h2>Huvudfönstret</h2>
+<p>Tabb flyttar genom dessa kontroller i ordning:</p>
+<ol>
+<li>Källor och artiklar: ett träd. Den första grenen är Toppnyheter, följd av en gren per nyhetskälla. Tryck Högerpil för att expandera en gren och Nedpil för att gå igenom dess artiklar. Tryck Enter på en artikel för att hoppa till dess text.</li>
+<li>Artikel: ett skrivskyddat fält med texten i den valda artikeln. Sammanfattningen från flödet visas direkt och ersätts strax därefter av hela artikeln, när källans webbplats tillåter det.</li>
+<li>Rensa: tömmer fältet Artikel och avmarkerar artikeln.</li>
+<li>Stäng: stänger fönstret. Escape gör samma sak.</li>
+<li>Sök i artiklar: skriv ett eller flera nyckelord och tryck Enter. Trädet visar då bara de artiklar vars rubrik eller sammanfattning innehåller alla nyckelorden. Töm fältet och tryck Enter för att visa allt igen.</li>
+<li>Uppdatera: hämtar alla flöden igen.</li>
+</ol>
+
+<h2>Inställningar</h2>
+<p>Öppna NVDA-menyn, Inställningar, Inställningar, och välj kategorin Nyhetsflöden.</p>
+<ul>
+<li>Land: vilket lands tidningar och nyhetstjänster som visas. Det första valet, Automatiskt, använder landet som angetts i Windows regioninställningar. Det andra, Internationellt, visar världsomspännande nyhetstjänster som BBC, Al Jazeera, Reuters och Associated Press. Sedan följer alla länder i bokstavsordning; tryck på första bokstaven i ett lands namn för att gå till det. Landsnamn visas på ditt NVDA-språk och sorteras enligt dess alfabetiska regler, så att bokstäver med accenter och andra särskilda bokstäver hamnar där du väntar dig.</li>
+<li>Visa även internationella nyhetstjänster: lägger till de internationella källorna efter ditt lands källor.</li>
+<li>Uppdatera flödena när fönstret öppnas: när rutan inte är markerad öppnas fönstret med artiklarna från förra gången, och du uppdaterar med knappen Uppdatera. Att byta land hämtar alltid flödena igen.</li>
+<li>Objekt per flöde: hur många artiklar som visas för varje källa, från 5 till 200. Många källor publicerar färre artiklar i sitt flöde än detta maximum.</li>
+<li>Antal toppnyheter: hur många artiklar grenen Toppnyheter innehåller, från 5 till 200.</li>
+<li>Använd de inbyggda källorna: avmarkera för att bara se dina egna källor. Detta är bara tillgängligt när du har lagt till minst en egen källa.</li>
+<li>Egna källor: dina egna RSS- eller Atom-flöden, med knapparna Lägg till, Ta bort, Redigera, Flytta upp och Flytta ned. Egna källor visas oavsett vilket land du väljer.</li>
+</ul>
+
+<h2>Anmärkningar</h2>
+<ul>
+<li>Många tidningar publicerar inte längre egna RSS-flöden. Deras rubriker kommer från Google Nyheter, och för dessa finns bara rubriken och en länk. Den sista källan för varje land, Google News följt av landets namn, innehåller artiklarna om landet från alla publikationer som Google Nyheter följer.</li>
+<li>Vissa källor lägger artiklar bakom betalvägg eller blockerar automatisk läsning. För de artiklarna visas sammanfattningen i stället för hela artikeln.</li>
+<li>Detta tillägg hette tidigare Indonesian Newspapers. Om du använde det, ta bort Indonesian Newspapers i Tilläggsbutiken efter att du installerat Nyhetsflöden, eftersom båda använder samma kortkommando. Dina egna källor förs över.</li>
+</ul>
+</body>
+</html>
