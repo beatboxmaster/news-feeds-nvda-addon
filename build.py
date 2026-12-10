@@ -21,4 +21,6 @@ with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as archive:
 		for fileName in files:
 			path = os.path.join(folder, fileName)
 			archive.write(path, os.path.relpath(path, source).replace(os.sep, "/"))
+	# The licence, kept once at the top of the repository, goes into the package too.
+	archive.write(os.path.join(here, "LICENSE"), "LICENSE")
 print("Created", target)
