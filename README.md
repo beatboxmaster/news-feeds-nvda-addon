@@ -61,4 +61,4 @@ This add-on was previously called Indonesian Newspapers. If you used it, remove 
 
 ## Licence
 
-News Feeds is free software, licensed under the GNU General Public License, version 2, the same licence as NVDA. See [LICENSE](LICENSE).
+News Feeds is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version, the same terms as NVDA. See [LICENSE](LICENSE).
