@@ -58,3 +58,7 @@ This compiles the translations and creates `newsFeeds-<version>.nvda-addon` from
 See [CHANGELOG.md](CHANGELOG.md). It is also translated into every language, in the [changelog](changelog) folder.
 
 This add-on was previously called Indonesian Newspapers. If you used it, remove Indonesian Newspapers after installing News Feeds, as both use the same shortcut. Your custom sources are carried over.
+
+## Licence
+
+News Feeds is free software, licensed under the GNU General Public License, version 2, the same licence as NVDA. See [LICENSE](LICENSE).
